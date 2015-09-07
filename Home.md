@@ -1,5 +1,5 @@
 This repository aims to provide the official library of e-lab's ReC for the arduino platform: A tool to control remote experiments within (but not limited to) the e-lab infrastructure. It is written in C++.
-This is a developer tool, aimed at experiment creators/ programmers. If you are a regular user, please refer to [links](#More information)
+This is a developer tool, aimed at experiment creators/ programmers. If you are a regular user, please refer to [links](#more-information)
 
 #What is e-lab?
 

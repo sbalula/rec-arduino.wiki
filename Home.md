@@ -13,7 +13,10 @@ This laboratory provides remote control of real physics experiments over the Int
 - to provide to teachers and professors an auxiliary tool based on information and communication technologies for science,
 - to motivate students to learn science by showing them real situations that prove the theory,
 - to allow the realization of not so safe experiments (e.g. radioactivity), and
-- to provide expensive experiments which can not be acquired by a school or institution. Because of this, e-lab is a free, accessible, remotely controlled laboratory and can be accessed by everyone which has a computer with internet.
+- to provide expensive experiments which can not be acquired by a school or institution.
+
+##Who can use it?
+Anyone! An e-lab user is someone just like you. It is free, there is no need for registration or passwords. You just need java installed in your computer and an internet connection. 
 
 ##Links
 Start at the [International Portal](http://www.e-lab.ist.utl.pt/). You can also find the following links useful:
@@ -23,9 +26,4 @@ Start at the [International Portal](http://www.e-lab.ist.utl.pt/). You can also 
 - [Live video feed](http://www.elab.ist.utl.pt/?page_id=111).
 - [Image gallery](http://www.elab.ist.utl.pt/?page_id=123)
 - [Youtube Channel](http://www.youtube.com/user/wwwelab)
-
-##Who can use it?
-Anyone! An e-lab user is someone just like you. There is no need for registration or passwords. You just need java installed in your computer.
-
-##More information
-Please visit the [FAQ](http://groups.ist.utl.pt/wwwelab/wiki/index.php?title=FAQ.en).
+- More information: Please visit the [FAQ](http://groups.ist.utl.pt/wwwelab/wiki/index.php?title=FAQ.en).

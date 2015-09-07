@@ -1,11 +1,13 @@
+This repository aims to provide the official library of e-lab's ReC for the arduino platform: A tool to control remote experiments within (but not limited to) the e-lab infrastructure. It is written in C++.
+This is a developer tool, aimed at experiment creators/ programmers. If you are a regular user, please refer to [links](##More information)
+
 #What is e-lab?
 
-##Description
 e-lab is a remotely controlled laboratory localized at Instituto Superior Técnico (IST) of the University of Lisbon.
 
 This laboratory provides remote control of real physics experiments over the Internet. It’s main purposes are:
 
-- to provide e-learning of science (24 hours per day and 7 days a week), by providing real scientific experiments (remotely controlled ) and the tools needed for the subsequent data analysis ,
+- to provide 24/7 e-learning of science, by providing real scientific experiments (remotely controlled) and the tools needed for the subsequent data analysis ,
 - to provide to teachers and professors an auxiliary tool based on information and communication technologies for science,
 - to motivate students to learn science by showing them real situations that prove the theory,
 - to allow the realization of not so safe experiments (e.g. radioactivity), and
@@ -16,7 +18,7 @@ This laboratory provides remote control of real physics experiments over the Int
 The main component is e-lab itself.
 
 The support structure starts at the [International Portal](http://www.e-lab.ist.utl.pt/). From here the user can access the entire e-lab universe:
-
+- [e-lab Laboratory](http://elab.ist.utl.pt/rec.web//)
 - [Content Management](http://groups.ist.utl.pt/wwwelab/wiki/index.php?title=Main_Page): a wiki-like documentation center that contains articles, protocols and other useful information. [PT/EN]
 - [Fitteia](http://www.elab.ist.utl.pt/?page_id=175): a web-based fitting tool that can be used to study the experimental data given by an experiment and reach the final result.
 - [Live video feed](http://www.elab.ist.utl.pt/?page_id=111).
@@ -28,3 +30,5 @@ Anyone!
 
 ##More information
 Please visit the [FAQ](http://groups.ist.utl.pt/wwwelab/wiki/index.php?title=FAQ.en).
+
+#What is ReC Generic Driver

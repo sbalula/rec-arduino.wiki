@@ -26,4 +26,4 @@ Start at the [International Portal](http://www.e-lab.ist.utl.pt/). You can also 
 - [Live video feed](http://www.elab.ist.utl.pt/?page_id=111).
 - [Image gallery](http://www.elab.ist.utl.pt/?page_id=123)
 - [Youtube Channel](http://www.youtube.com/user/wwwelab)
-- More information: Please visit the [FAQ](http://groups.ist.utl.pt/wwwelab/wiki/index.php?title=FAQ.en).
+- [FAQ](http://groups.ist.utl.pt/wwwelab/wiki/index.php?title=FAQ.en).

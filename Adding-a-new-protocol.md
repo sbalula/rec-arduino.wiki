@@ -1,6 +1,4 @@
-> Find/Replace all `?` with the protocol number.
->`?` must be a positive integer.
-> Do not skip numbers
+> Find/Replace all `?` with the protocol number, where `?` must be a positive integer. Do not skip numbers
 
 1) Add a file named `p?.h` according to the following model:
 ```Cpp
@@ -48,7 +46,7 @@ extern class P?: public proto {
 > If one of the above functions is to be used in several protocols, consider defining it at `pdefault.h`.
 In this case clear the references to this functions at `p?.h`.
 
-4) When you find the code has been fully tested, turn off debug mode at `user_define.h`
+4) When you think the code has been fully tested, turn off debug mode at `user_define.h`
 ```C
 #define DEBUG 0 //1 for ON, 0 for OFF
 ```
